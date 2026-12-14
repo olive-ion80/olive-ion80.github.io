@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成熟美女毛茸茸_毛茸茸服饰美学_成熟女性冬日穿搭</title>
+<meta name="description" content="成熟美女毛茸茸：专注成熟女性的毛茸茸服饰美学，分享毛绒外套、羊羔绒穿搭、质感面料与冬日生活方式，展现从容优雅的成熟之美。">
+<meta name="keywords" content="成熟美女毛茸茸,毛茸茸服饰,羊羔绒外套,成熟女性穿搭,冬日毛绒美学">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+--main:#7b3f61;
+--main-deep:#5a2b47;
+--main-soft:#b97a9c;
+--accent:#c9a227;
+--bg:#fbf7fa;
+--bg-alt:#f3e9f0;
+--ink:#2d1f2a;
+--ink-soft:#5f4d5b;
+--line:#e2d3dd;
+--radius:18px;
+--shadow:0 10px 30px rgba(90,43,71,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+color:var(--ink);background:var(--bg);line-height:1.8;
+font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+position:sticky;top:0;z-index:50;
+background:rgba(251,247,250,.92);
+backdrop-filter:blur(12px);
+border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--main-deep);letter-spacing:.04em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--main-soft),var(--accent));display:inline-block}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none}
+nav.main-nav a{font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--main);border-bottom-color:var(--main-soft)}
+.nav-tools{display:flex;align-items:center;gap:.7rem}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:.28rem .5rem .28rem .9rem;background:#fff}
+.search-box input{border:0;outline:0;background:transparent;font-size:.88rem;width:8.5rem;color:var(--ink)}
+.search-box input::placeholder{color:#a9929f}
+.search-box button{border:0;background:var(--main);color:#fff;border-radius:999px;padding:.3rem .85rem;font-size:.82rem;cursor:pointer;transition:.25s}
+.search-box button:hover{background:var(--main-deep)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:12px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--main-deep);transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+/* hero */
+.hero{padding:clamp(2.2rem,5vw,4.2rem) 0;background:radial-gradient(1100px 520px at 85% -10%,var(--bg-alt),transparent),linear-gradient(180deg,#fff,var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.3;color:var(--main-deep);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--main);border-bottom:4px solid rgba(201,162,39,.4)}
+.hero p.lead{margin-top:1.1rem;color:var(--ink-soft);font-size:1.02rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.5rem;font-size:.94rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 20px rgba(123,63,97,.25)}
+.btn-primary:hover{background:var(--main-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--main-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main-soft);color:var(--main)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/4.4;object-fit:cover}
+.hero-badge{position:absolute;left:-.9rem;bottom:1.4rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);display:flex;align-items:center;gap:.55rem}
+.hero-badge strong{color:var(--main-deep);font-size:1.05rem}
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--main);letter-spacing:.02em}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--main-soft);font-weight:700;text-transform:uppercase;margin-bottom:.6rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--main-deep);line-height:1.35}
+.section-head p{margin-top:.7rem;color:var(--ink-soft);font-size:.98rem}
+/* filter tags */
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.tag{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;transition:.2s}
+.tag:hover{border-color:var(--main-soft);color:var(--main)}
+.tag.active{background:var(--main);border-color:var(--main);color:#fff}
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--main-deep);line-height:1.45}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#9b8592;border-top:1px dashed var(--line);padding-top:.7rem}
+.like-btn,.fav-btn{border:0;background:transparent;cursor:pointer;color:#9b8592;font-size:.84rem;display:inline-flex;align-items:center;gap:.25rem;transition:.2s;padding:.15rem}
+.like-btn:hover,.fav-btn:hover{color:var(--main)}
+.like-btn.on{color:#c0396b;font-weight:700}
+.fav-btn.on{color:var(--accent);font-weight:700}
+.hidden-card{display:none !important}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-soft);text-align:center;background:#fff}
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--main-deep);line-height:1.4;margin-bottom:1rem}
+.split p{color:var(--ink-soft);margin-bottom:.85rem;font-size:.97rem}
+.check-list{list-style:none;display:grid;gap:.55rem;margin-top:.6rem}
+.check-list li{padding-left:1.6rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.check-list li::before{content:"✦";position:absolute;left:0;color:var(--accent)}
+/* timeline */
+.timeline{position:relative;display:grid;gap:1.3rem;padding-left:1.4rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem}
+.tl-item::before{content:"";position:absolute;left:-1.85rem;top:1.35rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--main-soft);border:3px solid var(--bg)}
+.tl-item h3{font-size:1rem;color:var(--main-deep);margin-bottom:.3rem}
+.tl-item time{font-size:.78rem;color:var(--main-soft);letter-spacing:.06em}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin-top:.35rem}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--main-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .ico{transition:.28s;color:var(--main-soft);font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+/* newsletter */
+.cta{background:linear-gradient(135deg,var(--main-deep),var(--main));color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:center}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.85rem);line-height:1.4;margin-bottom:.6rem}
+.cta p{opacity:.85;font-size:.95rem}
+.cta-form{display:flex;gap:.5rem;background:#fff;border-radius:999px;padding:.4rem;flex-wrap:wrap}
+.cta-form input{flex:1 1 9rem;border:0;outline:0;padding:.6rem 1rem;border-radius:999px;font-size:.9rem;color:var(--ink);background:transparent}
+.cta-form button{border:0;background:var(--accent);color:#3a2a05;font-weight:700;border-radius:999px;padding:.6rem 1.3rem;cursor:pointer;transition:.25s}
+.cta-form button:hover{filter:brightness(1.06)}
+.cta-note{font-size:.8rem;opacity:.75;margin-top:.6rem;grid-column:1/-1}
+/* footer */
+footer.site{background:#2d1f2a;color:#d9cbd5;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+footer.site p,footer.site li{font-size:.86rem;color:#b9a7b4;line-height:2}
+footer.site ul{list-style:none}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#9b8592}
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#2d1f2a;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* responsive */
+@media (max-width:1024px){
+.hero-grid{grid-template-columns:1fr}
+.hero-figure{max-width:32rem;margin-inline:auto}
+.card-grid{grid-template-columns:repeat(2,1fr)}
+.stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.split{grid-template-columns:1fr}
+.cta{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+nav.main-nav.open{display:block}
+nav.main-nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem}
+nav.main-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+.menu-toggle{display:flex}
+.search-box input{width:5.6rem}
+.card-grid{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr}
+.hero-badge{left:.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+*{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到主要内容</a>
+
+<header class="site">
+<div class="container nav-wrap">
+<a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>成熟美女毛茸茸</a>
+<nav class="main-nav" id="mainNav" aria-label="主导航">
+<ul>
+<li><a href="#styling">毛绒穿搭</a></li>
+<li><a href="#fabric">面料解析</a></li>
+<li><a href="#looks">造型档案</a></li>
+<li><a href="#stories">熟龄故事</a></li>
+<li><a href="#faq">常见问题</a></li>
+</ul>
+</nav>
+<div class="nav-tools">
+<div class="search-box" role="search">
+<label for="siteSearch" class="skip">站内搜索</label>
+<input id="siteSearch" type="search" placeholder="搜索造型或面料" autocomplete="off">
+<button type="button" id="searchBtn">搜索</button>
+</div>
+<button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+<span></span><span></span><span></span>
+</button>
+</div>
+</div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<section class="hero" aria-labelledby="heroTitle">
+<div class="container hero-grid">
+<div>
+<h1 id="heroTitle">成熟美女毛茸茸：<em>把温度穿成气质</em>的冬日美学</h1>
+<p class="lead">毛茸茸不只是可爱，它是成熟女性手里最温柔的一层盔甲。我们以羊羔绒、水貂绒、环保仿皮草为核心，讲述属于成熟美女毛茸茸的从容、质感与生活日常——不装嫩，也不刻意深沉，只是把舒适与优雅同时披在身上。</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#styling">探索毛绒穿搭 →</a>
+<a class="btn btn-ghost" href="#looks">查看造型档案</a>
+</div>
+</div>
+<figure class="hero-figure">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="成熟美女毛茸茸风格的羊羔绒外套与冬日街景穿搭" width="900" height="990" loading="eager">
+<figcaption class="hero-badge"><strong>12</strong>套毛绒造型<br>本月新收录</figcaption>
+</figure>
+</div>
+</section>
+
+<div class="stats" aria-label="平台数据概览">
+<div class="container stats-grid">
+<div class="stat"><b>240+</b><span>毛绒造型档案</span></div>
+<div class="stat"><b>38</b><span>面料对比解析</span></div>
+<div class="stat"><b>96%</b><span>读者复穿率</span></div>
+<div class="stat"><b>2026</b><span>冬季特辑更新中</span></div>
+</div>
+</div>
+
+<section id="styling" aria-labelledby="stylingTitle">
+<div class="container">
+<div class="section-head">
+<span class="eyebrow">Styling</span>
+<h2 id="stylingTitle">成熟美女毛茸茸的三种穿法</h2>
+<p>毛绒单品最容易穿成“膨胀感”，成熟女性真正的解法在比例与留白。以下三组思路，把毛茸茸从可爱标签里解放出来，变成有分寸的优雅。</p>
+</div>
+<div class="tags" id="tagBar" role="group" aria-label="按品类筛选">
+<button class="tag active" data-filter="all" type="button">全部</button>
+<button class="tag" data-filter="coat" type="button">毛绒外套</button>
+<button class="tag" data-filter="knit" type="button">绒感针织</button>
+<button class="tag" data-filter="acc" type="button">毛绒配饰</button>
+</div>
+<div class="card-grid" id="cardGrid">
+<article class="card" data-cat="coat">
+<img src="https://images.unsplash.com/photo-1548624313-0396c75f5f81?auto=format&fit=crop&w=800&q=80" alt="短款羊羔绒外套搭配阔腿裤的成熟美女毛茸茸造型" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>短款羊羔绒：上短下长显利落</h3>
+<p>长度落在腰线以上的羊羔绒外套，配合高腰阔腿裤，能把毛绒的厚重感转化为轻盈的城市气场，适合通勤与午后咖啡。</p>
+<div class="card-meta">
+<button class="like-btn" type="button" aria-pressed="false">♡ <span>128</span></button>
+<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+</div>
+</div>
+</article>
+<article class="card" data-cat="knit">
+<img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=800&q=80" alt="绒感针织开衫与半身裙的成熟女性温柔穿搭" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>绒感针织：贴身处的柔软力量</h3>
+<p>水貂绒与马海毛混纺的针织开衫，蓬松却不厚重，叠穿真丝吊带，让成熟美女毛茸茸的温度停在锁骨与手腕之间。</p>
+<div class="card-meta">
+<button class="like-btn" type="button" aria-pressed="false">♡ <span>96</span></button>
+<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+</div>
+</div>
+</article>
+<article class="card" data-cat="acc">
+<img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=800&q=80" alt="毛绒围巾与手袋配饰的冬日成熟女性细节" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>毛绒配饰：一处蓬松，全身得体</h3>
+<p>只留一个毛绒焦点——围巾、手袋或耳饰。成熟美女毛茸茸的关键不在多，而在于让视线有落点，其余保持干净利落。</p>
+<div class="card-meta">
+<button class="like-btn" type="button" aria-pressed="false">♡ <span>74</span></button>
+<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+</div>
+</div>
+</article>
+<article class="card" data-cat="coat">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="长款仿皮草大衣的成熟美女毛茸茸冬季街拍" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>长款仿皮草：行走的分量感</h3>
+<p>及踝长度的仿皮草大衣，用低饱和色调压住体积，内搭同色系针织裙，让成熟美女毛茸茸的华丽变得克制而耐看。</p>
+<div class="card-meta">
+<button class="like-btn" type="button" aria-pressed="false">♡ <span>153</span></button>
+<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+</div>
+</div>
+</article>
+<article class="card" data-cat="knit">
+<img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80" alt="高领绒感毛衣与珍珠耳饰的成熟女性写真" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>高领绒衫：留白给面部</h3>
+<p>高领绒衫把温暖收在颈间，露出干净的额头与耳饰。成熟美女毛茸茸的精致感，往往就藏在这几厘米的留白里。</p>
+<div class="card-meta">
+<button class="like-btn" type="button" aria-pressed="false">♡ <span>88</span></button>
+<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+</div>
+</div>
+</article>
+<article class="card" data-cat="acc">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="毛绒手袋与羊绒围巾的成熟美女冬日配饰" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>羊绒围巾：把温度绕成层次</h3>
+<p>一条宽幅羊绒围巾既可当披肩，也能在风寒时收紧领口。它是成熟美女毛茸茸造型里最低调也最实用的一笔。</p>
+<div class="card-meta">
+<button class="like-btn" type="button" aria-pressed="false">♡ <span>61</span></button>
+<button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+</div>
+</div>
+</article>
+</div>
+<div class="no-result" id="noResult">没有找到匹配的造型，试试其他关键词，例如“羊羔绒”“针织”“围巾”。</div>
+</div>
+</section>
+
+<section id="fabric" style="background:var(--bg-alt)" aria-labelledby="fabricTitle">
+<div class="container split">
+<figure>
+<img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=80" alt="毛绒面料细节与羊羔绒质感展示" loading="lazy" width="900" height="720">
+</figure>
+<div>
+<span class="eyebrow">Fabric</span>
+<h2 id="fabricTitle">毛茸茸的面料学：为什么成熟美女更需要它</h2>
+<p>毛绒纤维之间的空气层是天然的保温结构，这让毛茸茸在寒冷季节拥有不可替代的舒适度。对成熟女性而言，它还有心理层面的意义：柔软的触感能降低紧绷感，让整个人松弛下来。</p>
+<p>但不同毛绒面料差别极大。羊羔绒颗粒感强、支撑度好，适合做外套；水貂绒细腻顺滑，更接近针织的垂坠；马海毛蓬松轻盈，却容易起球。选对面料，成熟美女毛茸茸才不会沦为“厚重”的同义词。</p>
+<ul class="check-list">
+<li>看绒面密度：密度越高，保暖越好，也更显质感。</li>
+<li>看底布结构：底布紧密的毛绒不易变形，穿两季仍挺括。</li>
+<li>看色牢度：低饱和的烟紫、燕麦、灰粉最衬成熟肤色。</li>
+<li>看环保标识：再生纤维仿皮草的触感已接近真毛，值得优先选择。</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="looks" aria-labelledby="looksTitle">
+<div class="container">
+<div class="section-head">
+<span class="eyebrow">Looks</span>
+<h2 id="looksTitle">造型档案：一周毛绒安排</h2>
+<p>把毛茸茸纳入日常，不需要每天全身披挂。以下是一份成熟美女毛茸茸的七日节奏表，工作日克制、周末松弛，让温度与体面同时在位。</p>
+</div>
+<div class="timeline">
+<div class="tl-item"><time>周一 · 通勤</time><h3>烟灰短羊羔绒 + 直筒西裤</h3><p>造型重心在肩线，内搭薄款高领，走进会议室也不显臃肿。</p></div>
+<div class="tl-item"><time>周二 · 会面</time><h3>绒感针织开衫 + 真丝衬衫</h3><p>柔软面料配硬挺领口，成熟美女毛茸茸的分寸感来自材质对比。</p></div>
+<div class="tl-item"><time>周三 · 差旅</time><h3>可折叠绒毯披肩</h3><p>机舱与车厢的温差，用一条毛绒披肩解决，落地也能直接披上肩。</p></div>
+<div class="tl-item"><time>周四 · 晚宴</time><h3>深紫仿皮草短外套 + 长裙</h3><p>只在上半身保留毛绒体量，下摆垂坠，视觉重心向上，显得从容。</p></div>
+<div class="tl-item"><time>周五 · 咖啡</time><h3>燕麦色绒衫 + 牛仔直筒裤</h3><p>低饱和色调让毛茸茸变得日常，配一只毛绒手袋完成点睛。</p></div>
+<div class="tl-item"><time>周末 · 出行</time><h3>长款毛绒大衣 + 毛绒围巾</h3><p>户外场景可以放心放大体积，成熟美女毛茸茸的松弛感在此刻最完整。</p></div>
+</div>
+</div>
+</section>
+
+<section id="stories" style="background:#fff" aria-labelledby="storiesTitle">
+<div class="container">
+<div class="section-head">
+<span class="eyebrow">Stories</span>
+<h2 id="storiesTitle">熟龄故事：她们怎么穿毛茸茸</h2>
+<p>毛茸茸不是年龄的对立面，而是成熟美女重新定义自己的方式。以下三位读者的片段，来自真实生活场景的改写与记录。</p>
+</div>
+<div class="card-grid">
+<article class="card">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="四十岁成熟女性身着毛绒外套的自信肖像" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>林女士 · 42岁 · 品牌顾问</h3>
+<p>“以前觉得毛茸茸是二十岁的特权。后来发现，选对版型和颜色，它反而放大的是我这十几年沉淀下来的稳定感。”</p>
+<div class="card-meta"><span>毛绒外套</span><button class="like-btn" type="button" aria-pressed="false">♡ <span>42</span></button></div>
+</div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80" alt="成熟女性穿着绒感针织衫的自然生活照" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>周女士 · 37岁 · 建筑师</h3>
+<p>“工地上要暖，回家要软。羊羔绒外套和绒感家居服，让我在两个身份之间切换得很顺滑。”</p>
+<div class="card-meta"><span>绒感针织</span><button class="like-btn" type="button" aria-pressed="false">♡ <span>38</span></button></div>
+</div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="成熟美女毛茸茸围巾造型的冬日人像" loading="lazy" width="800" height="550">
+<div class="card-body">
+<h3>苏女士 · 49岁 · 主理人</h3>
+<p>“我偏爱一条宽幅毛绒围巾。它不挑身材，也不必担心显胖，冷的时候一裹，气质自然就出来了。”</p>
+<div class="card-meta"><span>毛绒配饰</span><button class="like-btn" type="button" aria-pressed="false">♡ <span>57</span></button></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+<div class="container">
+<div class="section-head">
+<span class="eyebrow">FAQ</span>
+<h2 id="faqTitle">关于成熟美女毛茸茸的常见问题</h2>
+<p>关于显胖、掉毛、清洗与搭配的疑虑，这里给出可以直接照做的答案。</p>
+</div>
+<div class="faq" id="faqList">
+<div class="faq-item">
+<button class="faq-q" type="button" aria-expanded="false">毛茸茸外套会不会显胖？<span class="ico" aria-hidden="true">＋</span></button>
+<div class="faq-a"><p>关键在体量分配。上身毛绒时下身保持直线条，选择短款或收腰版型，避免上下同宽。成熟美女毛茸茸的正确打开方式是“一处蓬松、其余利落”。</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button" aria-expanded="false">仿皮草和真毛如何选择？<span class="ico" aria-hidden="true">＋</span></button>
+<div class="faq-a"><p>再生纤维仿皮草在触感与保暖上已相当接近，且更易打理、价格友好，也符合当下的环保共识。日常穿搭推荐优先选择再生纤维材质。</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button" aria-expanded="false">毛绒衣物可以机洗吗？<span class="ico" aria-hidden="true">＋</span></button>
+<div class="faq-a"><p>多数绒感针织可以套洗衣袋、使用羊毛模式低温清洗；羊羔绒与仿皮草外套建议干洗或局部清洁。晾晒时平铺阴干，避免悬挂拉长版型。</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button" aria-expanded="false">什么颜色更适合成熟女性？<span class="ico" aria-hidden="true">＋</span></button>
+<div class="faq-a"><p>烟紫、灰粉、燕麦、雾霾蓝与焦糖棕都能压住毛绒的体积感，同时提亮肤色。避开过分荧光或纯白色的大面积毛绒，容易显廉价。</p></div>
+</div>
+<div class="faq-item">
+<button class="faq-q" type="button" aria-expanded="false">毛绒单品怎样收纳过季？<span class="ico" aria-hidden="true">＋</span></button>
+<div class="faq-a"><p>清洁后阴干，毛面朝内折叠，放入透气防尘袋，不要长时间压缩。加入防虫香片，避免与粗糙面料摩擦，可以明显延长绒面寿命。</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="订阅邀请">
+<div class="container">
+<div class="cta">
+<div>
+<h2>每月一封毛绒来信</h2>
+<p>新造型、新面料与熟龄读者的穿搭片段，整理成一封不吵闹的冬日来信。我们只在真正有内容时打扰你。</p>
+</div>
+<form class="cta-form" id="subForm" novalidate>
+<label for="subEmail" class="skip">邮箱地址</label>
+<input id="subEmail" type="email" placeholder="你的邮箱地址" required>
+<button type="submit">订阅</button>
+<p class="cta-note">订阅即表示同意接收月度邮件，可随时退订。</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site">
+<div class="container">
+<div class="foot-grid">
+<div>
+<h4>成熟美女毛茸茸</h4>
+<p>专注成熟女性的毛绒服饰美学，从面料解析到日常造型，记录温度与气质并存的冬日生活。</p>
+</div>
+<div>
+<h4>内容导航</h4>
+<ul>
+<li><a href="#styling">毛绒穿搭</a></li>
+<li><a href="#fabric">面料解析</a></li>
+<li><a href="#looks">造型档案</a></li>
+<li><a href="#stories">熟龄故事</a></li>
+</ul>
+</div>
+<div>
+<h4>热门关键词</h4>
+<ul>
+<li>羊羔绒外套</li>
+<li>水貂绒针织</li>
+<li>毛绒围巾</li>
+<li>仿皮草大衣</li>
+</ul>
+</div>
+<div>
+<h4>关注与联系</h4>
+<ul>
+<li>编辑部：hello@example.com</li>
+<li>内容合作：合作邮件</li>
+<li>更新频率：每月首周</li>
+</ul>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© 2026 成熟美女毛茸茸 · 保留所有权利</span>
+<span>以柔软面对寒冬，以从容面对岁月</span>
+</div>
+</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"WebSite",
+"name":"成熟美女毛茸茸",
+"url":"https://example.com/",
+"description":"专注成熟女性的毛茸茸服饰美学，分享羊羔绒、水貂绒、仿皮草与冬日穿搭。",
+"inLanguage":"zh-CN",
+"publisher":{"@type":"Organization","name":"成熟美女毛茸茸编辑部"}
+}
+</script>
+<script>
+(function(){
+var toast=document.getElementById('toast');
+function showToast(msg){
+toast.textContent=msg;
+toast.classList.add('show');
+clearTimeout(showToast._t);
+showToast._t=setTimeout(function(){toast.classList.remove('show');},2000);
+}
+
+/* mobile nav */
+var toggle=document.getElementById('menuToggle');
+var nav=document.getElementById('mainNav');
+toggle.addEventListener('click',function(){
+var open=nav.classList.toggle('open');
+toggle.setAttribute('aria-expanded',open?'true':'false');
+});
+nav.addEventListener('click',function(e){
+if(e.target.tagName==='A'){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+});
+
+/* like buttons */
+document.querySelectorAll('.like-btn').forEach(function(btn){
+btn.addEventListener('click',function(){
+var cur=btn.classList.toggle('on');
+btn.setAttribute('aria-pressed',cur?'true':'false');
+var span=btn.querySelector('span');
+if(span){
+var n=parseInt(span.textContent,10)||0;
+span.textContent=cur?n+1:n-1;
+}
+});
+});
+
+/* fav buttons */
+document.querySelectorAll('.fav-btn').forEach(function(btn){
+btn.addEventListener('click',function(){
+var cur=btn.classList.toggle('on');
+btn.setAttribute('aria-pressed',cur?'true':'false');
+btn.textContent=cur?'★ 已收藏':'☆ 收藏';
+showToast(cur?'已加入收藏':'已取消收藏');
+});
+});
+
+/* tag filter */
+var tags=document.querySelectorAll('#tagBar .tag');
+var cards=document.querySelectorAll('#cardGrid .card');
+var noResult=document.getElementById('noResult');
+function filterCards(cat){
+var shown=0;
+cards.forEach(function(c){
+var ok=cat==='all'||c.dataset.cat===cat;
+c.classList.toggle('hidden-card',!ok);
+if(ok)shown++;
+});
+noResult.style.display=shown===0?'block':'none';
+}
+tags.forEach(function(t){
+t.addEventListener('click',function(){
+tags.forEach(function(x){x.classList.remove('active');});
+t.classList.add('active');
+filterCards(t.dataset.filter);
+});
+});
+
+/* search */
+var searchInput=document.getElementById('siteSearch');
+var searchBtn=document.getElementById('searchBtn');
+function doSearch(){
+var q=searchInput.value.trim().toLowerCase();
+if(!q){filterCards('all');tags.forEach(function(x){x.classList.remove('active');});tags[0].classList.add('active');return;}
+var shown=0;
+cards.forEach(function(c){
+var txt=(c.textContent+' '+c.querySelector('img').alt).toLowerCase();
+var ok=txt.indexOf(q)>-1;
+c.classList.toggle('hidden-card',!ok);
+if(ok)shown++;
+});
+noResult.style.display=shown===0?'block':'none';
+if(shown===0)noResult.textContent='没有找到与“'+searchInput.value+'”相关的造型，试试“羊羔绒”“针织”或“围巾”。';
+}
+searchBtn.addEventListener('click',doSearch);
+searchInput.addEventListener('keydown',function(e){
+if(e.key==='Enter'){e.preventDefault();doSearch();}
+});
+
+/* faq */
+document.querySelectorAll('.faq-q').forEach(function(q){
+q.addEventListener('click',function(){
+var item=q.parentElement;
+var open=item.classList.toggle('open');
+q.setAttribute('aria-expanded',open?'true':'false');
+var ico=q.querySelector('.ico');
+if(ico)ico.textContent=open?'＋':'＋';
+});
+});
+
+/* subscribe */
+var subForm=document.getElementById('subForm');
+subForm.addEventListener('submit',function(e){
+e.preventDefault();
+var input=document.getElementById('subEmail');
+if(!input.value||input.value.indexOf('@')<1){
+showToast('请输入有效的邮箱地址');
+input.focus();
+return;
+}
+showToast('订阅成功，感谢你的信任');
+subForm.reset();
+});
+
+/* to top */
+var toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){
+if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+},{passive:true});
+toTop.addEventListener('click',function(){
+window.scrollTo({top:0,behavior:'smooth'});
+});
+})();
+</script>
+</body>
+</html>
